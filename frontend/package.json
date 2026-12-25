@@ -7,21 +7,16 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test src/"
   },
   "dependencies": {
-    "@ffmpeg/ffmpeg": "^0.12.15",
-    "@ffmpeg/util": "^0.12.2",
+    "@fontsource/vt323": "^6.0.0",
     "@fortawesome/free-solid-svg-icons": "^6.4.0",
     "@fortawesome/react-fontawesome": "^0.2.0",
-    "antd": "^5.23.2",
-    "axios": "^1.4.0",
     "daisyui": "^2.51.6",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-spinners-kit": "^1.9.1",
-    "react-youtube": "^10.1.0",
-    "wavesurfer.js": "^6.6.3"
+    "react-dom": "^18.2.0"
   },
   "devDependencies": {
     "@types/react": "^18.0.28",
